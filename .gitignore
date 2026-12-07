@@ -1,0 +1,25 @@
+# Local secrets and env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+cookies/
+sessions/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local scratch
+tmp/
+*.log
+
+# Exported mail the owner may add locally
+*.eml
+*.mbox
